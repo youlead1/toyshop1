@@ -1,0 +1,28 @@
+.bg-1{
+    background-color: #A5C926;
+}
+.text-1{
+    color: #A5C926;
+}
+
+.showcase{
+    background-image: url(https://assets.website-files.com/5badda2935e11303a89a461e/5baddd4835e113c6299a48f5_li-tzuni-507346-unsplash.jpg);
+    height: 80vh;
+    background-position: center;
+    background-size: cover;
+
+}
+.showcase-btn{
+    background-color: #A5C926;
+}
+.toys .row .wooden-toys{
+    background-color: #FB416B;
+}
+
+.story{
+    height: 50vh;
+    background-image: linear-gradient(rgba(128, 128, 128, 0.242),rgba(0, 0, 0, 0.27)),url(https://assets.website-files.com/5badda2935e11303a89a461e/5baf3d57ace69c149bb331b8_tim-gouw-165547-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}

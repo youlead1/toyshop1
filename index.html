@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <!-- ===================================================================================================== -->
+    <section class="position-sticky top-0">
+        <!-- green section -->
+        <div class="bg-1">
+            <div class="container py-2">
+                <div class="row align-items-center">
+                    <div class="col-md-8 col-12 mb-md-0 mb-2">
+                        <div class="d-md-flex d-block text-md-start text-center gap-3">
+                            <p class="text-white mb-md-0 mb-1">
+                                Call Us: +1 213 974-5898
+                            </p>
+                            <p class="text-white mb-0">Email : <a href="#" class="text-white">toystore@template.com</a></p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-12 text-md-end text-center">
+                        <div class="d-flex gap-3 justify-content-md-end justify-content-center">
+                            <i class="fa-brands fa-facebook" style="color: white;"></i>
+                            <i class="fa-brands fa-twitter" style="color: white;"></i>
+                            <i class="fa-brands fa-instagram" style="color: white;"></i>
+                            <i class="fa-brands fa-linkedin" style="color: white;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">Toy Store</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav">
+                        <a class="nav-link active" aria-current="page" href="#catalogue">Catalogue</a>
+                        <a class="nav-link" href="#delivery">Delivery</a>
+                        <a class="nav-link" href="#about">About</a>
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </div>
+                    <div class="navbar-nav ms-auto">
+                        <a class="nav-link active" aria-current="page" href="#">Cart <i
+                                class="fa-solid fa-cart-shopping"></i></a>
+                        <a class="nav-link" href="#">0</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <!-- Showcase -->
+    <section class="showcase d-flex align-items-center">
+        <div class="container py-5">
+            <div class="text-center bg-light p-4 p-md-5 rounded-5 mx-auto" style="max-width: 600px;">
+                <p class="text-1">Say Hello to ToyStore!</p>
+                <h2 class="py-3">Free Ecommerce<br>Template for Webflow</h2>
+                <button class="btn btn-outline-success rounded-5">Open Catalogue</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- toys types -->
+    <section id="catalogue" class="toys container py-5">
+        <div class="row">
+            <div class="col-lg-6 col-md-12 col-sm-12 mb-4 mb-lg-0">
+                <div class="bg-warning d-flex align-items-center justify-content-between p-4 p-sm-5 rounded-5">
+                    <div class="d-flex align-items-center flex-column flex-sm-row gap-4">
+                        <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5badf21356ac5470c84dfbf4_33903-2-plush-toy-transparent-image-min-p-500.png"
+                            alt="Stuffed Animals" class="img-fluid" style="max-width: 200px;">
+                        <div class="text-center text-sm-start text-white">
+                            <h3 class="mb-3">Stuffed Animals</h3>
+                            <button class="btn btn-light rounded-5">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12 col-sm-12">
+                <div class="wooden-toys d-flex align-items-center justify-content-between p-4 p-sm-5 rounded-5">
+                    <div class="d-flex align-items-center flex-column-reverse flex-sm-row gap-4">
+                        <div class="text-center text-sm-start text-white">
+                            <h3 class="mb-3">Wooden Toys</h3>
+                            <button class="btn btn-light rounded-5">Shop Now</button>
+                        </div>
+                        <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5badf2131f2da24c02171c72_33727-9-wooden-toy-transparent-image-min-p-500.png"
+                            alt="Wooden Toys" class="img-fluid" style="max-width: 200px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container py-5">
+        <div class="titles d-flex justify-content-between align-items-center p-3">
+            <h2 class="fw-bold">Stuffed Animals</h2>
+            <a href="#" class="text-dark fw-bold">See All Toys</a>
+        </div>
+        <hr>
+        <div class="row py-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="text-center rounded-5 shadow p-3">
+                    <img src="https://assets.website-files.com/5baddb6a35e113da0e9a4802/5bae12942ca03553bf0d536c_33903-2-plush-toy-transparent-image-min.png"
+                        alt="" class="w-50">
+                    <h3 class="py-3">Item Name</h3>
+                    <p class="px-3 py-1 bg-1 w-50 mx-auto rounded-5">$ 30.00 USD</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="text-center rounded-5 shadow p-3">
+                    <img src="https://assets.website-files.com/5baddb6a35e113da0e9a4802/5bae12942ca03553bf0d536c_33903-2-plush-toy-transparent-image-min.png"
+                        alt="" class="w-50">
+                    <h3 class="py-3">Item Name</h3>
+                    <p class="px-3 py-1 bg-1 w-50 mx-auto rounded-5">$ 30.00 USD</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="text-center rounded-5 shadow p-3">
+                    <img src="https://assets.website-files.com/5baddb6a35e113da0e9a4802/5bae0f7a1f2da258291736c4_33908-7-plush-toy-file-min.png"
+                        alt="" class="w-50">
+                    <h3 class="py-3">Item Name</h3>
+                    <p class="px-3 py-1 bg-1 w-50 mx-auto rounded-5">$ 30.00 USD</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="text-center rounded-5 shadow p-3">
+                    <img src="https://assets.website-files.com/5baddb6a35e113da0e9a4802/5bae0f1835e11376299a8089_33878-5-plush-toy-transparent-min.png"
+                        alt="" class="w-50">
+                    <h3 class="py-3">Item Name</h3>
+                    <p class="px-3 py-1 bg-1 w-50 mx-auto rounded-5">$ 30.00 USD</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <div class="titles d-flex justify-content-between align-items-center p-3">
+            <h2 class="fw-bold">Wooden Toys</h2>
+            <a href="#" class="text-dark fw-bold">See All Toys</a>
+        </div>
+        <hr>
+        <div class="row py-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="text-center rounded-5 shadow p-3">
+                    <img src="https://assets.website-files.com/5baddb6a35e113da0e9a4802/5baf529c7a16ad5b5fd9fdf3_33727-9-wooden-toy-transparent-image-min.png"
+                        alt="" class="w-50">
+                    <h3 class="py-3">Item Name</h3>
+                    <p class="px-3 py-1 bg-1 w-50 mx-auto rounded-5">$ 30.00 USD</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="text-center rounded-5 shadow p-3">
+                    <img src="https://assets.website-files.com/5baddb6a35e113da0e9a4802/5bae12942ca03553bf0d536c_33903-2-plush-toy-transparent-image-min.png"
+                        alt="" class="w-50">
+                    <h3 class="py-3">Item Name</h3>
+                    <p class="px-3 py-1 bg-1 w-50 mx-auto rounded-5">$ 30.00 USD</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="text-center rounded-5 shadow p-3">
+                    <img src="https://assets.website-files.com/5baddb6a35e113da0e9a4802/5bae12942ca03553bf0d536c_33903-2-plush-toy-transparent-image-min.png"
+                        alt="" class="w-50">
+                    <h3 class="py-3">Item Name</h3>
+                    <p class="px-3 py-1 bg-1 w-50 mx-auto rounded-5">$ 30.00 USD</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="text-center rounded-5 shadow p-3">
+                    <img src="https://assets.website-files.com/5baddb6a35e113da0e9a4802/5bae12942ca03553bf0d536c_33903-2-plush-toy-transparent-image-min.png"
+                        alt="" class="w-50">
+                    <h3 class="py-3">Item Name</h3>
+                    <p class="px-3 py-1 bg-1 w-50 mx-auto rounded-5">$ 30.00 USD</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="about" class="story d-flex align-items-center justify-content-center">
+        <div class="text-center text-white">
+            <p>About The Shop</p>
+            <h2>Whatch Our story</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere debitis tempore odio magni animi incidunt
+                autem deleniti. Repellat, pariatur itaque.</p>
+                <i class="fa-solid fa-circle-play fa-3x" style="color: greenyellow;"></i>
+        </div>
+        
+    </section>
+
+    <section id="delivery" class="container py-5">
+        <p class="text-center text-success">Delivery Information</p>
+        <h2 class="text-center">Fast & Reliable Delivery</h2>
+        <div class="text-center py-4">
+            <p>We offer quick and reliable delivery services to ensure your toys reach you safely and on time.</p>
+            <p>Free shipping on orders over $50!</p>
+        </div>
+    </section>
+
+    <section class="about-us container py-5 ">
+        <p class="text-center text-success">Made for Webflow</p>
+        <h2 class="text-center">Simple & Colorful Ecommerce<br>Template for Your Business</h2>
+
+        <div class="row py-5 d-flex align-items-center justify-content-center">
+            <div class="col-lg-6 col-md-12 p-5">
+                <div class="text-lg-start text-md-center">
+                    <h2>Available for FREE!</h2>
+                    <hr class="w-50">
+                    <p>A successful marketing plan relies heavily on the pulling-power of advertising copy. Writing result-oriented ad copy is difficult, as it must appeal to, entice, and convince consumers to take action. There is no magic formula to write perfect ad copy</p>
+                    <button class="btn btn-success rounded-5 px-5 py-2">
+                        Get it now
+                    </button>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5bb5c77ee73150e2021b0db4_side-image-01-p-1080.jpeg" alt="" class="w-100 rounded-5">
+            </div>
+        </div>
+
+    </section>
+
+
+    <section class="container py-4">
+        <div class="rounded-4 bg-light border shadow p-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-lg-0 mb-4">
+                    <div class="d-flex align-items-center gap-4">
+                        <i class="fa-solid fa-paper-plane fa-3x d-none d-sm-block"></i>
+                        <h2 class="h3 mb-0">Subscribe to our newsletter<br>
+                            & get 10% <span class="text-success">discount!</span></h2>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="d-flex flex-column flex-sm-row gap-3">
+                        <input type="email" class="form-control py-2" placeholder="Enter Your Email Address">
+                        <button class="btn btn-success px-4 py-2">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5 text-center">
+        <p class="text-center text-success fw-bold">@workflow</p>
+        <h2 class="text-center fw-bold">We're on Instagram!</h2>
+
+        <div class="row py-5">
+            <div class="col-lg-2 col-md-4">
+                <div class="p-3">
+                    <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5badecf79395558fbeb88a49_instagram-01.jpg" alt="" class="rounded-5 w-100">
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <div class="p-3">
+                    <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5badecf735e113f8679a57e6_instagram-02.jpg" alt="" class="rounded-5 w-100">
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <div class="p-3">
+                    <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5badecf735e11327b99a57e7_instagram-03.jpg" alt="" class="rounded-5 w-100">
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <div class="p-3">
+                    <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5badecf7939555df08b88a48_instagram-04.jpg" alt="" class="rounded-5 w-100">
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <div class="p-3">
+                    <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5badecf7939555514eb88a4a_instagram-05.jpg" alt="" class="rounded-5 w-100">
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <div class="p-3">
+                    <img src="https://assets.website-files.com/5badda2935e11303a89a461e/5badecf71f2da2228d17155f_instagram-06.jpg" alt="" class="rounded-5 w-100">
+                </div>
+            </div>
+        </div>
+
+        <button class="btn btn-success rounded-5 px-5 py-3 text-center ">see all photos</button>
+    </section>
+
+    <section id="contact" class="container py-5">
+        <div class="text-center mb-5">
+            <p class="text-success fw-bold">Get in Touch</p>
+            <h2 class="fw-bold">Contact Us</h2>
+            <p class="text-muted">Have questions? We're here to help!</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="contact-info p-4 bg-light rounded-4">
+                    <h3 class="mb-4">Contact Information</h3>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fa-solid fa-location-dot me-3 text-success"></i>
+                        <p class="mb-0">123 Toy Street, Playville, TC 12345</p>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fa-solid fa-phone me-3 text-success"></i>
+                        <p class="mb-0">+1 213 974-5898</p>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fa-solid fa-envelope me-3 text-success"></i>
+                        <p class="mb-0">toystore@template.com</p>
+                    </div>
+                    <div class="social-links mt-4">
+                        <h4 class="mb-3">Follow Us</h4>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-success"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                            <a href="#" class="text-success"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                            <a href="#" class="text-success"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="contact-form p-4 bg-light rounded-4">
+                    <h3 class="mb-4">Send us a Message</h3>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control rounded-3" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control rounded-3" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control rounded-3" placeholder="Subject">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control rounded-3" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-success rounded-5 px-4">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-1 py-5">
+        <div class="container">
+            <div class="row mb-4 text-white">
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <h2>ToyStore</h2>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4 mb-lg-0">
+                    <div class="row text-center text-md-start">
+                        <div class="col-sm-6 mb-3 mb-sm-0">
+                            <a class="nav-link mb-2" href="#catalogue">Catalogue</a>
+                            <a class="nav-link mb-2" href="#delivery">Delivery</a>
+                        </div>
+                        <div class="col-sm-6">
+                            <a class="nav-link mb-2" href="#about">About</a>
+                            <a class="nav-link mb-2" href="#contact">Contact</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12 text-center text-lg-end">
+                    <div class="d-flex gap-3 justify-content-center justify-content-lg-end">
+                        <a href="#" class="text-white"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-white">
+            <div class="row text-white">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">Created with love by <a href="#" class="text-white">Elastic Themes</a></p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-md-end gap-3">
+                        <a href="#" class="text-white">Powered by Webflow</a>
+                        <a href="#" class="text-white">Style Guide</a>
+                        <a href="#" class="text-white">Licensing</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
